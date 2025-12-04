@@ -1,0 +1,46 @@
+# -------------------------
+# Global Node Modules Ignore
+# -------------------------
+**/node_modules/
+
+# -------------------------
+# Logs
+# -------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------------
+# Environment Files
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Build Outputs (Frontend - Next.js)
+# -------------------------
+.next/
+out/
+build/
+dist/
+
+# -------------------------
+# Build Outputs (Backend)
+# -------------------------
+backend/dist/
+backend/build/
+
+# -------------------------
+# OS / Editor Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Misc
+# -------------------------
+*.pem
+*.key
